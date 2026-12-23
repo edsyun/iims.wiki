@@ -4,6 +4,7 @@
 
 > **2.0.0 起只保留服务端一个形态**：桌面 GUI 与独立命令行工具均已彻底移除，唯一入口是 `iims-server`。1.x 的桌面端 / CLI 用户请停留在 1.1.x。
 > 当前版本：**v2.0.3**（见 [Releases](https://github.com/edsyun/iims/releases)）。
+> English readers: see [English](English) or [README.en.md](https://github.com/edsyun/iims/blob/develop/README.en.md).
 
 ## 快速导航
 

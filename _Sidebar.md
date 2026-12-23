@@ -3,6 +3,7 @@
 **开始**
 
 - [首页](Home)
+- [English](English)
 - [快速开始](Quick-Start)
 - [功能总览](Features)
 - [用户指南](User-Guide)
